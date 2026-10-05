@@ -201,10 +201,28 @@ msgstr "Fluency program poster"
 
 # about.html ----------
 msgid "about_header"
-msgstr "About"
+msgstr "About My Practice"
 
 msgid "about_text_1"
-msgstr "I’m Amanda, a registered Speech-Language Pathologist with the College of Audiologists and Speech-Language Pathologists of Ontario (CASLPO) from Hong Kong, currently living in Canada. I provide regulated speech and language services to children and their families, with a focus on Autism Spectrum Disorder, speech sound disorders, and fluency disorders, delivered through both in-home and online sessions."
+msgstr "I’m Amanda, a registered Speech-Language Pathologist with the College of Audiologists and Speech-Language Pathologists of Ontario (CASLPO) from Hong Kong, currently living in Canada. I provide regulated speech and language services to children and their families, in North York and across Toronto, delivered through both in-home and online sessions."
+
+msgid "about_areas_of_practice"
+msgstr "Areas of Practice:"
+
+msgid "about_area_of_practice_1"
+msgstr "Stuttering and fluency"
+
+msgid "about_area_of_practice_2"
+msgstr "Early intervention"
+
+msgid "about_area_of_practice_3"
+msgstr "Receptive and Expressive language"
+
+msgid "about_area_of_practice_4"
+msgstr "Speech sound disorders"
+
+msgid "about_area_of_practice_5"
+msgstr "Social communication for autistic children and teens"
 
 msgid "about_text_2"
 msgstr "I also offer personalized online Cantonese lessons (a non-regulated service) for learners of all ages, supporting them in building confidence, enjoying the language, and progressing at their own pace."
@@ -218,14 +236,14 @@ msgstr "Registered Speech-Language Pathologist (College of Audiologists and Spee
 msgid "about_professional_registrations_2"
 msgstr "Overseas Member of the Hong Kong Association of Speech Therapists"
 
-msgid "about_qualifications_header"
-msgstr "Qualifications"
+msgid "about_education_header"
+msgstr "Education"
 
-msgid "about_qualifications_text_1"
-msgstr "Bachelor of Arts (Major in Linguistics and Minor in Translation)"
+msgid "about_education_text_1"
+msgstr "Master of Science in Educational Speech-Language Pathology and Learning Disabilities from The Education University of Hong Kong"
 
-msgid "about_qualifications_text_2"
-msgstr "Master of Science in Educational Speech-Language Pathology and Learning Disabilities"
+msgid "about_education_text_2"
+msgstr "Bachelor of Arts (Major in Linguistics and Minor in Translation) from The University of Hong Kong"
 
 msgid "about_professional_training_header"
 msgstr "Professional Training"
@@ -241,6 +259,9 @@ msgstr "Prompts for Restructuring Oral Muscular Phonetic Targets (PROMPT) - Intr
 
 msgid "about_professional_trainins_text_4"
 msgstr "Oral Placement Therapy (OPT) - Level 1"
+
+msgid "about_professional_trainins_text_5"
+msgstr "Completed Social Thinking® Training for the We Thinkers! curriculum"
 
 
 # contact.html ----------

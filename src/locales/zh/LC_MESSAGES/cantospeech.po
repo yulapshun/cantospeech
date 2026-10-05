@@ -204,7 +204,25 @@ msgid "about_header"
 msgstr "關於"
 
 msgid "about_text_1"
-msgstr "Hello, 我叫Amanda。我曾於香港社福機構任言語治療師，現於加拿大以獨立言語治療師 (Speech-Language Pathologist (SLP, Reg. CASLPO) 形式執業，提供上門及視像言語治療服務（受監管服務），特別支援有自閉症譜系障礙、發音障礙或說話不流暢的孩子。"
+msgstr "Hello, 我叫Amanda。我曾於香港社福機構任言語治療師，現於加拿大以獨立言語治療師 (Speech-Language Pathologist (SLP, Reg. CASLPO) 形式執業，為居住在北約克及多倫多地區的家庭提供上門及視像言語治療服務（受監管服務）。"
+
+msgid "about_areas_of_practice"
+msgstr "服務範疇："
+
+msgid "about_area_of_practice_1"
+msgstr "口吃及說話流暢度"
+
+msgid "about_area_of_practice_2"
+msgstr "早期介入"
+
+msgid "about_area_of_practice_3"
+msgstr "語言理解及語言表達"
+
+msgid "about_area_of_practice_4"
+msgstr "咬字發音"
+
+msgid "about_area_of_practice_5"
+msgstr "自閉症兒童及青少年的社交溝通"
 
 msgid "about_text_2"
 msgstr "同時，我亦提供線上廣東話課程（非受監管服務），適合所有有意學習廣東話的人士。"
@@ -218,14 +236,14 @@ msgstr "Registered Speech-Language Pathologist (College of Audiologists and Spee
 msgid "about_professional_registrations_2"
 msgstr "香港言語治療師協會海外會員"
 
-msgid "about_qualifications_header"
-msgstr "資歷"
+msgid "about_education_header"
+msgstr "學歷"
 
-msgid "about_qualifications_text_1"
-msgstr "文學士(主修語言學、副修翻譯）"
+msgid "about_education_text_1"
+msgstr "香港教育大學教育言語及語言病理學暨學習障礙理學碩士"
 
-msgid "about_qualifications_text_2"
-msgstr "教育言語及語言病理學暨學習障礙理學碩士"
+msgid "about_education_text_2"
+msgstr "香港大學文學士(主修語言學、副修翻譯）"
 
 msgid "about_professional_training_header"
 msgstr "持續進修"
@@ -241,6 +259,9 @@ msgstr "Prompts for Restructuring Oral Muscular Phonetic Targets (PROMPT) - Intr
 
 msgid "about_professional_trainins_text_4"
 msgstr "Oral Placement Therapy (OPT) - Level 1"
+
+msgid "about_professional_trainins_text_5"
+msgstr "Completed Social Thinking® Training for the We Thinkers! curriculum"
 
 # contact.html ----------
 msgid "contact_header"
