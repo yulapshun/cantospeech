@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="{{ gettext("lang_code") }}">
+  <head>
+    <title>{{ gettext("title") }}</title>
+    {% include 'head_common.html' %}
+  </head>
+  <body class="service-page stuttering-fluency-page">
+    {% with current_page="/stuttering_fluency.html" %}
+      {% include 'header.html' %}
+    {% endwith %}
+    <main>
+      <h1>{{ gettext("stuttering_fluency_header") }}</h1>
+      <h4>{{ _("stuttering_fluency_subheader") }}</h4>
+      <section>
+        <h5>{{ _("stuttering_fluency_desc_header_1") }}</h5>
+        <p>{{ _("stuttering_fluency_desc_text_1_1") }}</p>
+      </section>
+      <section>
+        <h5>{{ _("stuttering_fluency_desc_header_2") }}</h5>
+        <ul>
+          <li>{{ _("stuttering_fluency_desc_text_2_1") }}</li>
+          <li>{{ _("stuttering_fluency_desc_text_2_2") }}</li>
+          <li>{{ _("stuttering_fluency_desc_text_2_3") }}</li>
+          <li>{{ _("stuttering_fluency_desc_text_2_4") }}</li>
+        </ul>
+      </section>
+      <section>
+        <h5>{{ _("stuttering_fluency_desc_header_3") }}</h5>
+        <ul>
+          <li>{{ _("stuttering_fluency_desc_text_3_1") }}</li>
+          <li>{{ _("stuttering_fluency_desc_text_3_2") }}</li>
+          <li>{{ _("stuttering_fluency_desc_text_3_3") }}</li>
+        </ul>
+      </section>
+      <section>
+        <h5>{{ _("stuttering_fluency_desc_header_4") }}</h5>
+        <div><u>{{ _("stuttering_fluency_desc_text_4_1") }}</u></div>
+        <ul>
+          <li>{{ _("stuttering_fluency_desc_text_4_2") }}</li>
+          <li>{{ _("stuttering_fluency_desc_text_4_3") }}</li>
+          <li>{{ _("stuttering_fluency_desc_text_4_4") }}</li>
+          <li>{{ _("stuttering_fluency_desc_text_4_5") }}</li>
+        </ul>
+        <div><u>{{ _("stuttering_fluency_desc_text_4_6") }}</u></div>
+        <ul>
+          {% if _("stuttering_fluency_desc_text_4_7") != 'None' %}
+          <li>{{ _("stuttering_fluency_desc_text_4_7") }}</li>
+          {% endif %}
+          <li>{{ _("stuttering_fluency_desc_text_4_8") }}</li>
+          <ul>
+            <li>{{ _("stuttering_fluency_desc_text_4_9") }}</li>
+            <li>{{ _("stuttering_fluency_desc_text_4_10") }}</li>
+            <li>{{ _("stuttering_fluency_desc_text_4_11") }}</li>
+          </ul>
+          <li>{{ _("stuttering_fluency_desc_text_4_12") }}</li>
+          <li>{{ _("stuttering_fluency_desc_text_4_13") }}</li>
+        </ul>
+      </section>
+      <section>
+        <h5>{{ _("stuttering_fluency_desc_header_5") }}</h5>
+        <ul>
+          <li>{{ _("stuttering_fluency_desc_text_5_1") }}</li>
+          <li>{{ _("stuttering_fluency_desc_text_5_2") }}</li>
+        </ul>
+        <div>{{ _("stuttering_fluency_desc_text_5_3") }}</div>
+        <ul>
+          <li>{{ _("stuttering_fluency_desc_text_5_4") }}</li>
+          <li>{{ _("stuttering_fluency_desc_text_5_5") }}</li>
+          <li>{{ _("stuttering_fluency_desc_text_5_6") }}</li>
+          <li>{{ _("stuttering_fluency_desc_text_5_7") }}</li>
+          <li>{{ _("stuttering_fluency_desc_text_5_8") }}</li>
+          <li>{{ _("stuttering_fluency_desc_text_5_9") }}</li>
+        </ul>
+        <p>{{ _("stuttering_fluency_desc_text_5_10") }}</p>
+        <div>{{ _("stuttering_fluency_desc_text_5_11") }}</div>
+        <div>{{ _("stuttering_fluency_desc_text_5_12") }}</div>
+      </section>
+      <section>
+        <h5>{{ _("stuttering_fluency_desc_header_6") }}</h5>
+        <div class="two-columns lidcombe">
+          <div class="left">
+            <section>
+              <img class="poster" src="{{ gettext("lidcombe_poster_link") }}" alt="{{ gettext("lidcombe_poster_alt_text") }}"
+                loading="lazy" />
+            </section>
+          </div>
+          <div class="right">
+            <section>
+              <h2>{{ gettext("stuttering_fluency_lidcombe_header") }}</h2>
+              {{ gettext("stuttering_fluency_lidcombe_text_1") }}
+              <ul>
+                <li>{{ gettext("stuttering_fluency_lidcombe_text_2") }}<br />{{ gettext("stuttering_fluency_lidcombe_text_3") }}</li>
+                <li>{{ gettext("stuttering_fluency_lidcombe_text_4") }}</li>
+                <li>{{ gettext("stuttering_fluency_lidcombe_text_5") }}</li>
+                <li>{{ gettext("stuttering_fluency_lidcombe_text_6") }}</li>
+              </ul>
+            </section>
+          </div>
+        </div>
+        <div class="two-columns fluency">
+          <div class="left">
+            <section>
+              <img class="poster" src="{{ gettext("fluency_poster_link") }}" alt="{{ gettext("fluency_poster_alt_text") }}"
+                loading="lazy" />
+            </section>
+          </div>
+          <div class="right">
+            <section>
+              <h2>{{ gettext("stuttering_fluency_fluency_header") }}</h2>
+              {{ gettext("stuttering_fluency_fluency_text_1") }}
+              <ul>
+                <li>{{ gettext("stuttering_fluency_fluency_text_2") }}<br />{{ gettext("stuttering_fluency_fluency_text_3") }}</li>
+                <li>{{ gettext("stuttering_fluency_fluency_text_4") }}</li>
+                <li>{{ gettext("stuttering_fluency_fluency_text_5") }}</li>
+                <li>{{ gettext("stuttering_fluency_fluency_text_6") }}</li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </section>
+      <section>
+        <h5>{{ _("stuttering_fluency_desc_header_7") }}</h5>
+        <ul>
+          <li>{{ _("stuttering_fluency_desc_text_7_1") }}</li>
+          <li>{{ _("stuttering_fluency_desc_text_7_2") }}</li>
+          <li>{{ _("stuttering_fluency_desc_text_7_3") }}</li>
+          <li>{{ _("stuttering_fluency_desc_text_7_4") }}</li>
+          <li>{{ _("stuttering_fluency_desc_text_7_5") }}</li>
+        </ul>
+        <div class="button-container">
+          <div>{{ _("stuttering_fluency_desc_text_7_6") }}</div>
+          <a class="button-link light appointment-btn" href="{{ gettext("contact_link") }}">{{ gettext("book_an_appointment") }}</a>
+        </div>
+      </section>
+    </main>
+    {% include 'footer.html' %}
+  </body>
+</html>

@@ -31,6 +31,9 @@ msgstr "/en/lidcombe.html"
 msgid "fluency_link"
 msgstr "/en/fluency.html"
 
+msgid "stuttering_fluency_link"
+msgstr "/en/stuttering_fluency.html"
+
 msgid "resources_link"
 msgstr "/en/resources.html"
 
@@ -101,6 +104,9 @@ msgstr "Lidcombe Program"
 msgid "fluency_text"
 msgstr "Fluency Plus Program"
 
+msgid "stuttering_fluency_text"
+msgstr "Stuttering & Fluency"
+
 msgid "resources_text"
 msgstr "Resources"
 
@@ -162,6 +168,9 @@ msgstr "Online Cantonese Class"
 
 msgid "online_cantonese_class_index_description"
 msgstr "Cantonese for Kids • Conversational Cantonese • Cantonese for Bilingual Children"
+
+msgid "stuttering_fluency_link_aria_label"
+msgstr "Link to Stuttering and Fluency"
 
 msgid "stuttering_fluency_poster_alt_text"
 msgstr "Stuttering & fluency poster"
@@ -412,6 +421,193 @@ msgstr "Supports everyday speaking situations"
 
 msgid "fluency_text_6"
 msgstr "Improves fluency and communication confidence"
+
+# stuttering_fluency.html --------
+msgid "stuttering_fluency_header"
+msgstr "Stuttering & Fluency"
+
+msgid "stuttering_fluency_subheader"
+msgstr "Stuttering Therapy in Toronto & North York"
+
+msgid "stuttering_fluency_desc_header_1"
+msgstr "1.What Is Stuttering?"
+
+msgid "stuttering_fluency_desc_text_1_1"
+msgstr "Stuttering is a communication disorder characterized by disruptions in the forward flow of speech."
+
+msgid "stuttering_fluency_desc_header_2"
+msgstr "2.Common Signs of Stuttering"
+
+msgid "stuttering_fluency_desc_text_2_1"
+msgstr "Repeating sounds or words (e.g., I want want b-b-ball)"
+
+msgid "stuttering_fluency_desc_text_2_2"
+msgstr "Blocks- no airflow or voice for a moment or longer(e.g., Can I have _____ juice?)"
+
+msgid "stuttering_fluency_desc_text_2_3"
+msgstr "Prolongations (e.g., ssssun)"
+
+msgid "stuttering_fluency_desc_text_2_4"
+msgstr "With physical tension or struggle when speaking"
+
+msgid "stuttering_fluency_desc_header_3"
+msgstr "3.What Causes Stuttering?"
+
+msgid "stuttering_fluency_desc_text_3_1"
+msgstr "Stuttering has a genetic component and is influenced by multiple factors (e.g., speech and language development, temperament, and environment)"
+
+msgid "stuttering_fluency_desc_text_3_2"
+msgstr "Stuttering is not caused by stress or psychological problems, and parents do not cause it."
+
+msgid "stuttering_fluency_desc_text_3_3"
+msgstr "Early support can help families understand stuttering and decide whether intervention is appropriate."
+
+msgid "stuttering_fluency_desc_header_4"
+msgstr "4. How Can You Tell if your Child Is really Stuttering?"
+
+msgid "stuttering_fluency_desc_text_4_1"
+msgstr "Normal Disfluencies"
+
+msgid "stuttering_fluency_desc_text_4_2"
+msgstr "Speech sounds natural, without tension, struggle, or force."
+
+msgid "stuttering_fluency_desc_text_4_3"
+msgstr "Especially common around ages 2–3 and may still occur at 4–5 years old."
+
+msgid "stuttering_fluency_desc_text_4_4"
+msgstr "Children may repeat words or phrases, revise what they said, or use fillers such as “um” or “well.” These are often short and effortless."
+
+msgid "stuttering_fluency_desc_text_4_5"
+msgstr "Tend to come and go over time."
+
+msgid "stuttering_fluency_desc_text_4_6"
+msgstr "True Stuttering"
+
+msgid "stuttering_fluency_desc_text_4_7"
+msgstr "None"
+
+msgid "stuttering_fluency_desc_text_4_8"
+msgstr "Speech may sound or feel “stuck,” rushed, or effortful, with visible or audible tension."
+
+msgid "stuttering_fluency_desc_text_4_9"
+msgstr "Repetitions, prolongations, or blocksRepeating sounds or words: “I w-w-want that.”"
+
+msgid "stuttering_fluency_desc_text_4_10"
+msgstr "Prolonging a sound: “ssssun.”"
+
+msgid "stuttering_fluency_desc_text_4_11"
+msgstr "Blocking: unable to get the sound or word out for a moment."
+
+msgid "stuttering_fluency_desc_text_4_12"
+msgstr "Stuttering may occur frequently and repetitions may be repeated several times (e.g., “I li-li-li-li-like it”)."
+
+msgid "stuttering_fluency_desc_text_4_13"
+msgstr "A child may show frustration, tension, or try to avoid stuttering by changing words or adding extra sounds."
+
+msgid "stuttering_fluency_desc_header_5"
+msgstr "5. Does Stuttering Go Away on its Own?"
+
+msgid "stuttering_fluency_desc_text_5_1"
+msgstr "About 5% of children experience stuttering, most commonly beginning around ages 2–4."
+
+msgid "stuttering_fluency_desc_text_5_2"
+msgstr "About 75% of children who begin stuttering will naturally recover within 1–2 years."
+
+msgid "stuttering_fluency_desc_text_5_3"
+msgstr "Factors associated with persistent stuttering:"
+
+msgid "stuttering_fluency_desc_text_5_4"
+msgstr "Being male"
+
+msgid "stuttering_fluency_desc_text_5_5"
+msgstr "Family history of stuttering"
+
+msgid "stuttering_fluency_desc_text_5_6"
+msgstr "Older age at onset"
+
+msgid "stuttering_fluency_desc_text_5_7"
+msgstr "Poorer speech-sound skills"
+
+msgid "stuttering_fluency_desc_text_5_8"
+msgstr "Co-occurring speech or language difficulties"
+
+msgid "stuttering_fluency_desc_text_5_9"
+msgstr "Greater stuttering frequency"
+
+msgid "stuttering_fluency_desc_text_5_10"
+msgstr "References: Guitar (2013); Walsh et al. (2018) "
+
+msgid "stuttering_fluency_desc_text_5_11"
+msgstr "Early stuttering intervention, especially during the preschool years, can be highly beneficial."
+
+msgid "stuttering_fluency_desc_text_5_12"
+msgstr "Without support, stuttering may affect a child’s communication, confidence, and participation over time."
+
+msgid "stuttering_fluency_desc_header_6"
+msgstr "6. What does Stuttering Therapy Involve?"
+
+msgid "stuttering_fluency_lidcombe_header"
+msgstr "Lidcombe Program"
+
+msgid "stuttering_fluency_lidcombe_text_1"
+msgstr "Parents are trained by a speech-language pathologist to deliver specific verbal feedback in everyday situations to reinforce fluent speech and gently acknowledge stuttering."
+
+msgid "stuttering_fluency_lidcombe_text_2"
+msgstr "Research-based"
+
+msgid "stuttering_fluency_lidcombe_text_3"
+msgstr "The Program was developed by the Australian Stuttering Research Centre"
+
+msgid "stuttering_fluency_lidcombe_text_4"
+msgstr "Uses real-life conversations"
+
+msgid "stuttering_fluency_lidcombe_text_5"
+msgstr "During normal daily activities"
+
+msgid "stuttering_fluency_lidcombe_text_6"
+msgstr "Parent-led. clinician-supervised and child-friendly"
+
+msgid "stuttering_fluency_fluency_header"
+msgstr "Fluency Plus Program"
+
+msgid "stuttering_fluency_fluency_text_1"
+msgstr "Using fluency-enhancing and cognitive restructuring techniques to improve fluency and reduce anxiety/negative thoughts related to speaking."
+
+msgid "stuttering_fluency_fluency_text_2"
+msgstr "Research-based"
+
+msgid "stuttering_fluency_fluency_text_3"
+msgstr "The Program was developed by the Speech & Stuttering Institute in Canada"
+
+msgid "stuttering_fluency_fluency_text_4"
+msgstr "Clinician‑delivered"
+
+msgid "stuttering_fluency_fluency_text_5"
+msgstr "Supports everyday speaking situations"
+
+msgid "stuttering_fluency_fluency_text_6"
+msgstr "Improves fluency and communication confidence"
+
+msgid "stuttering_fluency_desc_header_7"
+msgstr "7. When Should I Take my Child for a Stuttering Assessment?"
+
+msgid "stuttering_fluency_desc_text_7_1"
+msgstr "Stuttering is frequent or increasing"
+
+msgid "stuttering_fluency_desc_text_7_2"
+msgstr "Shows tension, struggle, or blocks"
+
+msgid "stuttering_fluency_desc_text_7_3"
+msgstr "Becomes frustrated or avoids speaking"
+
+msgid "stuttering_fluency_desc_text_7_4"
+msgstr "Has been stuttering for 6–12 months or longer"
+
+msgid "stuttering_fluency_desc_text_7_5"
+msgstr "Has a family history of persistent stuttering"
+
+msgid "stuttering_fluency_desc_text_7_6"
+msgstr "When in doubt, an early assessment can help you understand your child’s stuttering and what to do next."
 
 # blog.html --------
 msgid "blog_header"

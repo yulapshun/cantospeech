@@ -31,6 +31,9 @@ msgstr "/zh/lidcombe.html"
 msgid "fluency_link"
 msgstr "/zh/fluency.html"
 
+msgid "stuttering_fluency_link"
+msgstr "/zh/stuttering_fluency.html"
+
 msgid "resources_link"
 msgstr "/zh/resources.html"
 
@@ -101,6 +104,9 @@ msgstr "Lidcombe Program"
 msgid "fluency_text"
 msgstr "Fluency Plus Program"
 
+msgid "stuttering_fluency_text"
+msgstr "口吃及說話流暢度"
+
 msgid "resources_text"
 msgstr "資源"
 
@@ -162,6 +168,9 @@ msgstr "網上廣東話課程"
 
 msgid "online_cantonese_class_index_description"
 msgstr "兒童廣東話 • 日常廣東話會話 • 雙語兒童廣東話"
+
+msgid "stuttering_fluency_link_aria_label"
+msgstr "Link to Stuttering and Fluency"
 
 msgid "stuttering_fluency_poster_alt_text"
 msgstr "Stuttering & fluency poster"
@@ -411,6 +420,193 @@ msgstr "支援日常說話情境"
 
 msgid "fluency_text_6"
 msgstr "提升說話流暢度與溝通自信"
+
+# stuttering_fluency.html --------
+msgid "stuttering_fluency_header"
+msgstr "口吃及說話流暢度"
+
+msgid "stuttering_fluency_subheader"
+msgstr "口吃治療 (北約克及多倫多)"
+
+msgid "stuttering_fluency_desc_header_1"
+msgstr "1. 什麼是口吃？"
+
+msgid "stuttering_fluency_desc_text_1_1"
+msgstr "口吃是一種溝通障礙，影響說話流暢度。"
+
+msgid "stuttering_fluency_desc_header_2"
+msgstr "2. 口吃的常見表現："
+
+msgid "stuttering_fluency_desc_text_2_1"
+msgstr "重複字詞（「我-我-要-要-波」）"
+
+msgid "stuttering_fluency_desc_text_2_2"
+msgstr "說話時卡住，難以說出下一個字(「我--波」)"
+
+msgid "stuttering_fluency_desc_text_2_3"
+msgstr "拉長聲音（「sss..水」）"
+
+msgid "stuttering_fluency_desc_text_2_4"
+msgstr "說話時伴隨身體動作（眨眼、聳肩、面部怪異表情等等）"
+
+msgid "stuttering_fluency_desc_header_3"
+msgstr "3. 什麼原因導致口吃？"
+
+msgid "stuttering_fluency_desc_text_3_1"
+msgstr "口吃有遺傳因素，亦會受到多方面因素影響，例如言語及語言發展、個人氣質及環境。"
+
+msgid "stuttering_fluency_desc_text_3_2"
+msgstr "口吃並不是由壓力或心理問題造成的，父母亦不會令孩子出現口吃。"
+
+msgid "stuttering_fluency_desc_text_3_3"
+msgstr "及早獲得支援，可以幫助家長了解孩子的口吃情況，並決定是否需要接受治療。"
+
+msgid "stuttering_fluency_desc_header_4"
+msgstr "4. 如何分辨孩子是否真的口吃？"
+
+msgid "stuttering_fluency_desc_text_4_1"
+msgstr "一般語言不流暢"
+
+msgid "stuttering_fluency_desc_text_4_2"
+msgstr "說話時自然、輕鬆，沒有明顯的緊張或用力。"
+
+msgid "stuttering_fluency_desc_text_4_3"
+msgstr "常見於 2–3歲的孩子，有時4–5歲仍可能出現。"
+
+msgid "stuttering_fluency_desc_text_4_4"
+msgstr "孩子可能會重複字詞或短句、重新組織句子，或使用「嗯」、「即係」等填充詞。"
+
+msgid "stuttering_fluency_desc_text_4_5"
+msgstr "情況往往會時有時無。"
+
+msgid "stuttering_fluency_desc_text_4_6"
+msgstr "口吃"
+
+msgid "stuttering_fluency_desc_text_4_7"
+msgstr "說話時看卡住、急促或需用力，並可能出現明顯的緊張。"
+
+msgid "stuttering_fluency_desc_text_4_8"
+msgstr "出現聲音或字詞重複、拉長聲音或卡住："
+
+msgid "stuttering_fluency_desc_text_4_9"
+msgstr "重複字詞（「我-我-要-要-波」）"
+
+msgid "stuttering_fluency_desc_text_4_10"
+msgstr "拉長聲音（「sss..水」）"
+
+msgid "stuttering_fluency_desc_text_4_11"
+msgstr "說話時卡住，難以說出下一個字(「我--波」)"
+
+msgid "stuttering_fluency_desc_text_4_12"
+msgstr "字詞重複次數較多，例如：「我-我-要-要-要-要-波」"
+
+msgid "stuttering_fluency_desc_text_4_13"
+msgstr "孩子可能因口吃感到受挫折、緊張，甚至開始避免某些字詞或說話情境。"
+
+msgid "stuttering_fluency_desc_header_5"
+msgstr "5. 口吃會自然消失嗎？"
+
+msgid "stuttering_fluency_desc_text_5_1"
+msgstr "約 5% 的孩子在 2–4歲時開始出現口吃。"
+
+msgid "stuttering_fluency_desc_text_5_2"
+msgstr "約 75%有口吃的孩子，其口吃會在 1–2年內自然消失。"
+
+msgid "stuttering_fluency_desc_text_5_3"
+msgstr "可能與持續性口吃有關的因素："
+
+msgid "stuttering_fluency_desc_text_5_4"
+msgstr "男孩"
+
+msgid "stuttering_fluency_desc_text_5_5"
+msgstr "有口吃家族史"
+
+msgid "stuttering_fluency_desc_text_5_6"
+msgstr "較遲開始口吃"
+
+msgid "stuttering_fluency_desc_text_5_7"
+msgstr "語音系統能力較弱"
+
+msgid "stuttering_fluency_desc_text_5_8"
+msgstr "理解及表達語言能力較弱"
+
+msgid "stuttering_fluency_desc_text_5_9"
+msgstr "較頻繁出現口吃"
+
+msgid "stuttering_fluency_desc_text_5_10"
+msgstr "參考資料： Guitar (2013); Walsh et al. (2018)"
+
+msgid "stuttering_fluency_desc_text_5_11"
+msgstr "如家長能及早理解及處理孩子的口吃問題，就能為孩子提供適切的支援。"
+
+msgid "stuttering_fluency_desc_text_5_12"
+msgstr "如沒有適切支援，口吃問題可能會隨時間影響孩子參與日常活動及其溝通能力和自信心。"
+
+msgid "stuttering_fluency_desc_header_6"
+msgstr "6.口吃治療包括什麼？"
+
+msgid "stuttering_fluency_lidcombe_header"
+msgstr "Lidcombe Program"
+
+msgid "stuttering_fluency_lidcombe_text_1"
+msgstr "父母在言語治療師指導下，學會如何在日常生活中測量幼兒口吃的嚴重程度及透過遊戲正面回應幼兒的口吃，幫助幼兒說話更流暢。"
+
+msgid "stuttering_fluency_lidcombe_text_2"
+msgstr "以實證為基礎"
+
+msgid "stuttering_fluency_lidcombe_text_3"
+msgstr "本計劃由Australian Stuttering Research Centre 開發"
+
+msgid "stuttering_fluency_lidcombe_text_4"
+msgstr "真實生活對話練習"
+
+msgid "stuttering_fluency_lidcombe_text_5"
+msgstr "日常活動中進行"
+
+msgid "stuttering_fluency_lidcombe_text_6"
+msgstr "家長主導，治療師監督，親子友善"
+
+msgid "stuttering_fluency_fluency_header"
+msgstr "Fluency Plus Program"
+
+msgid "stuttering_fluency_fluency_text_1"
+msgstr "透過運用流暢度提升技巧及認知重塑策略，幫助學齡兒童和成人說話更順暢，同時減少說話時的焦慮與負面想法，提升溝通自信。"
+
+msgid "stuttering_fluency_fluency_text_2"
+msgstr "研究支持"
+
+msgid "stuttering_fluency_fluency_text_3"
+msgstr "本計劃由加拿大Speech & Stuttering Institute開發"
+
+msgid "stuttering_fluency_fluency_text_4"
+msgstr "由治療師執行"
+
+msgid "stuttering_fluency_fluency_text_5"
+msgstr "支援日常說話情境"
+
+msgid "stuttering_fluency_fluency_text_6"
+msgstr "提升說話流暢度與溝通自信"
+
+msgid "stuttering_fluency_desc_header_7"
+msgstr "7. 什麼時候應該帶孩子接受口吃評估？"
+
+msgid "stuttering_fluency_desc_text_7_1"
+msgstr "口吃經常出現或越來越嚴重"
+
+msgid "stuttering_fluency_desc_text_7_2"
+msgstr "說話時出現緊張、用力或卡住"
+
+msgid "stuttering_fluency_desc_text_7_3"
+msgstr "因口吃感到挫折或開始避免說話"
+
+msgid "stuttering_fluency_desc_text_7_4"
+msgstr "口吃已持續 6–12個月或以上"
+
+msgid "stuttering_fluency_desc_text_7_5"
+msgstr "有口吃家族史"
+
+msgid "stuttering_fluency_desc_text_7_6"
+msgstr "如有疑問，請及早為孩子尋找言語治療師並進行評估。"
 
 # blog.html --------
 msgid "blog_header"
