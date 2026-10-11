@@ -375,53 +375,6 @@ msgstr "Services are available in Cantonese (supplement in English and Mandarin)
 msgid "cantonese_footnote"
 msgstr "*Online Cantonese class is a non-regulated service. It does not involve any therapeutic assessment or treatment. This service is separate from speech-language services and is intended for learners of Cantonese for cultural, academic, or personal enrichment."
 
-# lidcombe.html ----------
-msgid "stuttering_program_header"
-msgstr "Stuttering Program"
-
-msgid "lidcombe_header"
-msgstr "Lidcombe Program"
-
-msgid "lidcombe_text_1"
-msgstr "Parents are trained by a speech-language pathologist to deliver specific verbal feedback in everyday situations to reinforce fluent speech and gently acknowledge stuttering."
-
-msgid "lidcombe_text_2"
-msgstr "Research-based"
-
-msgid "lidcombe_text_3"
-msgstr "The Program was developed by the Australian Stuttering Research Centre"
-
-msgid "lidcombe_text_4"
-msgstr "Uses real-life conversations"
-
-msgid "lidcombe_text_5"
-msgstr "During normal daily activities"
-
-msgid "lidcombe_text_6"
-msgstr "Parent-led. clinician-supervised and child-friendly"
-
-# fluency.html ----------
-msgid "fluency_header"
-msgstr "Fluency Plus Program"
-
-msgid "fluency_text_1"
-msgstr "Using fluency-enhancing and cognitive restructuring techniques to improve fluency and reduce anxiety/negative thoughts related to speaking."
-
-msgid "fluency_text_2"
-msgstr "Research-based"
-
-msgid "fluency_text_3"
-msgstr "The Program was developed by the Speech & Stuttering Institute in Canada"
-
-msgid "fluency_text_4"
-msgstr "Clinician‑delivered"
-
-msgid "fluency_text_5"
-msgstr "Supports everyday speaking situations"
-
-msgid "fluency_text_6"
-msgstr "Improves fluency and communication confidence"
-
 # stuttering_fluency.html --------
 msgid "stuttering_fluency_header"
 msgstr "Stuttering & Fluency"
