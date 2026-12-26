@@ -562,6 +562,145 @@ msgstr "Has a family history of persistent stuttering"
 msgid "stuttering_fluency_desc_text_7_6"
 msgstr "When in doubt, an early assessment can help you understand your child’s stuttering and what to do next."
 
+# early_intervention.html --------
+msgid "early_intervention_header"
+msgstr "Early Intervention"
+
+msgid "early_intervention_subheader"
+msgstr "Early Intervention Therapy in Toronto & North York"
+
+msgid "early_intervention_desc_header_1"
+msgstr "1. Is My Child a Late Talker or Do They Have a Language Disorder?"
+
+msgid "early_intervention_desc_text_1_1"
+msgstr "Late talker:"
+
+msgid "early_intervention_desc_text_1_2"
+msgstr "A late talker uses fewer spoken words than expected for their age, while other areas of development are generally progressing as expected."
+
+msgid "early_intervention_desc_text_1_3"
+msgstr "For example, a late talker may:"
+
+msgid "early_intervention_desc_text_1_4"
+msgstr "Show interest in people and their surroundings, such as looking at others, sharing attention, bringing toys to show you, or noticing and exploring new things"
+
+msgid "early_intervention_desc_text_1_5"
+msgstr "Engage in play with others"
+
+msgid "early_intervention_desc_text_1_6"
+msgstr "Understand what others say"
+
+msgid "early_intervention_desc_text_1_7"
+msgstr "Use sounds, facial expressions, or actions to communicate their needs and ideas"
+
+msgid "early_intervention_desc_text_1_8"
+msgstr "Use gestures to communicate, such as pointing, waving, or reaching"
+
+msgid "early_intervention_desc_text_1_9"
+msgstr "Some late talkers catch up naturally, while others may benefit from early speech and language support."
+
+msgid "early_intervention_desc_text_1_10"
+msgstr "Language Disorder"
+
+msgid "early_intervention_desc_text_1_11"
+msgstr "A child with a language disorder may have difficulty understanding and/or using language, in addition to having fewer spoken words than expected for their age."
+
+msgid "early_intervention_desc_text_1_12"
+msgstr "For example, a child may have difficulty with:"
+
+msgid "early_intervention_desc_text_1_13"
+msgstr "Understanding language, such as following directions or understanding questions"
+
+msgid "early_intervention_desc_text_1_14"
+msgstr "Using words and sentences to communicate their needs and ideas"
+
+msgid "early_intervention_desc_text_1_15"
+msgstr "Learning and using new vocabulary"
+
+msgid "early_intervention_desc_text_1_16"
+msgstr "Combining words or sentences to express more complex ideas"
+
+msgid "early_intervention_desc_text_1_17"
+msgstr "Answering or asking questions"
+
+msgid "early_intervention_desc_text_1_18"
+msgstr "Using language to interact and communicate with others"
+
+msgid "early_intervention_desc_text_1_19"
+msgstr "Language difficulties can occur for different reasons and may be associated with other developmental differences. An SLP can assess your child's overall communication to better understand their strengths and needs."
+
+msgid "early_intervention_desc_header_2"
+msgstr "2. Can Autism Affect Speech and Language Development?"
+
+msgid "early_intervention_desc_text_2_1"
+msgstr "Yes. Autism can affect communication in different ways, and every child has a unique communication profile."
+
+msgid "early_intervention_desc_text_2_2"
+msgstr "Joint attention & early social communication — sharing attention and engaging with others"
+
+msgid "early_intervention_desc_text_2_3"
+msgstr "Understanding language — directions, questions, concepts, and implied meaning"
+
+msgid "early_intervention_desc_text_2_4"
+msgstr "Expressive language — communicating needs, ideas, and experiences"
+
+msgid "early_intervention_desc_text_2_5"
+msgstr "Echolalia — repeating words or phrases as learned language chunks. It can be meaningful and communicative, but does not always mean the child fully understands what the words mean."
+
+msgid "early_intervention_desc_text_2_6"
+msgstr "Pragmatic language — using language appropriately with others"
+
+msgid "early_intervention_desc_text_2_7"
+msgstr "Conversation skills — initiating, taking turns, staying on topic, and repairing communication"
+
+msgid "early_intervention_desc_header_3"
+msgstr "3. Can Bilingualism Cause Speech or Language Delay?"
+
+msgid "early_intervention_desc_text_3_1"
+msgstr "No. Bilingualism <b><u>does not</u></b> cause speech or language delay."
+
+msgid "early_intervention_desc_text_3_2"
+msgstr "Bilingual children may have different vocabulary and language skills across their languages, which is a normal part of bilingual development."
+
+msgid "early_intervention_desc_text_3_3"
+msgstr "A child’s communication should be considered across all of their languages, rather than judging development based on just one language."
+
+msgid "early_intervention_desc_text_3_4"
+msgstr "If a child has a true language disorder, difficulties are expected to be evident across the languages they use, although they may look different in each language."
+
+msgid "early_intervention_desc_header_4"
+msgstr "4. What Does Early Speech & Language Intervention Involve?"
+
+msgid "early_intervention_desc_text_4_1"
+msgstr "Early intervention combines parent coaching and play-based intervention to support communication in everyday life."
+
+msgid "early_intervention_desc_text_4_2"
+msgstr "<b>Early intervention may look like play, but it is much more than just playing.</b> It involves helping parents <b><u>change how they play, communicate, and respond to their child.</u></b>"
+
+msgid "early_intervention_desc_text_4_3"
+msgstr "Follow your child’s lead — notice their facial expressions, sounds, gestures, and interests."
+
+msgid "early_intervention_desc_text_4_4"
+msgstr "Play expansion — build on your child’s interests with purposeful actions, objects, and language."
+
+msgid "early_intervention_desc_text_4_5"
+msgstr "Use pauses intentionally — give your child opportunities to communicate."
+
+msgid "early_intervention_desc_text_4_6"
+msgstr "Use language intentionally — match your language to what your child is attending to."
+
+msgid "early_intervention_desc_text_4_7"
+msgstr "Respond to communication — notice and respond to sounds, gestures, facial expressions, and actions."
+
+msgid "early_intervention_desc_text_4_8"
+msgstr "Expand communication — build on your child’s sounds, words, gestures, and actions to encourage more communication."
+
+msgid "early_intervention_desc_text_4_9"
+msgstr "Everyday practice — use play and daily routines to support communication."
+
+msgid "early_intervention_desc_text_4_10"
+msgstr "Early intervention is not simply “playing with your child.” It is about changing how we communicate and interact with the child throughout the day. The goal is to help parents confidently support their child’s communication throughout the day."
+
 # blog.html --------
 msgid "blog_header"
 msgstr "Blog"

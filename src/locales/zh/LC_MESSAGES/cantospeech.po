@@ -561,6 +561,145 @@ msgstr "有口吃家族史"
 msgid "stuttering_fluency_desc_text_7_6"
 msgstr "如有疑問，請及早為孩子尋找言語治療師並進行評估。"
 
+# early_intervention.html --------
+msgid "early_intervention_header"
+msgstr "早期介入"
+
+msgid "early_intervention_subheader"
+msgstr "早期介入 (北約克及多倫多)"
+
+msgid "early_intervention_desc_header_1"
+msgstr "1. 我的孩子是語言發展較慢，還是有語言障礙？"
+
+msgid "early_intervention_desc_text_1_1"
+msgstr "語言發展較慢（Late Talker）："
+
+msgid "early_intervention_desc_text_1_2"
+msgstr "如孩子的語言發展較慢，他們說出的詞語會較同齡孩子少，但其他方面的發展一般都符合預期。"
+
+msgid "early_intervention_desc_text_1_3"
+msgstr "例如，他們可能會："
+
+msgid "early_intervention_desc_text_1_4"
+msgstr "對人和周圍環境有興趣 — 會看別人、與人分享注意力、拿玩具給你看，或留意及探索新事物"
+
+msgid "early_intervention_desc_text_1_5"
+msgstr "與別人一起玩"
+
+msgid "early_intervention_desc_text_1_6"
+msgstr "理解別人的說話"
+
+msgid "early_intervention_desc_text_1_7"
+msgstr "用聲音、表情或動作表達需要和想法"
+
+msgid "early_intervention_desc_text_1_8"
+msgstr "使用手勢溝通 — 例如指東西、揮手或伸手"
+
+msgid "early_intervention_desc_text_1_9"
+msgstr "有些孩子會自然追上語言發展，但有些孩子可能需要及早接受言語治療。"
+
+msgid "early_intervention_desc_text_1_10"
+msgstr "語言障礙（Language Disorder）："
+
+msgid "early_intervention_desc_text_1_11"
+msgstr "如孩子有語言障礙，他們除了說出的詞語較少外，可能在理解或使用語言方面也有較明顯困難。"
+
+msgid "early_intervention_desc_text_1_12"
+msgstr "例如，孩子可能在以下方面有困難："
+
+msgid "early_intervention_desc_text_1_13"
+msgstr "理解語言 — 例如跟從指令或理解問題"
+
+msgid "early_intervention_desc_text_1_14"
+msgstr "使用詞語及句子 — 表達需要和想法"
+
+msgid "early_intervention_desc_text_1_15"
+msgstr "學習及運用新詞彙"
+
+msgid "early_intervention_desc_text_1_16"
+msgstr "組合詞語或句子以表達較複雜的想法"
+
+msgid "early_intervention_desc_text_1_17"
+msgstr "回答或提出問題"
+
+msgid "early_intervention_desc_text_1_18"
+msgstr "使用語言與他人互動及溝通"
+
+msgid "early_intervention_desc_text_1_19"
+msgstr "語言障礙可能源於不同原因，也可能與其他發展差異有關。言語治療師可以全面評估孩子的溝通能力，了解其優勢及需要。"
+
+msgid "early_intervention_desc_header_2"
+msgstr "2. 自閉症會影響言語及語言發展嗎？"
+
+msgid "early_intervention_desc_text_2_1"
+msgstr "會。自閉症（Autism Spectrum Disorder, ASD）可能以不同方式影響溝通，每個孩子的溝通能力和需要都不一樣。"
+
+msgid "early_intervention_desc_text_2_2"
+msgstr "<b>共同注意力及早期社交溝通</b>：與他人分享注意力及互動能力"
+
+msgid "early_intervention_desc_text_2_3"
+msgstr "<b>語言理解</b>：理解指令、問題、概念及言外之意"
+
+msgid "early_intervention_desc_text_2_4"
+msgstr "<b>語言表達</b>：表達需要、想法及經歷"
+
+msgid "early_intervention_desc_text_2_5"
+msgstr "<b>鸚鵡學舌/仿說（Echolalia）</b>：重複別人說過的字詞或句子，可以是有意義及有溝通作用的，但不一定代表孩子完全明白這些句子的意思"
+
+msgid "early_intervention_desc_text_2_6"
+msgstr "<b>語言運用</b>：學習在不同社交情境中適當地使用語言"
+
+msgid "early_intervention_desc_text_2_7"
+msgstr "<b>對話能力</b>：開始對話、輪流說話、維持話題及修補溝通"
+
+msgid "early_intervention_desc_header_3"
+msgstr "雙語(Blingualism)會導致言語或語言遲緩嗎？"
+
+msgid "early_intervention_desc_text_3_1"
+msgstr "不會。雙語運用並不會導致言語或語言遲緩。"
+
+msgid "early_intervention_desc_text_3_2"
+msgstr "雙語兒童在不同語言中的詞彙及語言能力可能有所不同，這是雙語發展的正常現象。"
+
+msgid "early_intervention_desc_text_3_3"
+msgstr "評估兒童的溝通能力時，應考慮所有正在使用的語言，不是只看單一語言。"
+
+msgid "early_intervention_desc_text_3_4"
+msgstr "如果兒童確診有語言障礙，通常會在使用不同語言時也會出現困難，但具體表現可能因不同語言而有分別。"
+
+msgid "early_intervention_desc_header_4"
+msgstr "4. 早期介入(Early Intervention)包括甚麼？"
+
+msgid "early_intervention_desc_text_4_1"
+msgstr "早期介入(Early Intervention) 結合遊戲及家長指導，讓家長學習如何在日常生活中支援孩子的溝通發展。"
+
+msgid "early_intervention_desc_text_4_2"
+msgstr "早期介入看起來可能像是在玩，但並不只是陪孩子玩。重點是幫助家長學習與孩子玩耍、溝通及回應孩子的方式。"
+
+msgid "early_intervention_desc_text_4_3"
+msgstr "<b>跟隨孩子的興趣</b>：留意孩子的表情、聲音、手勢及興趣。"
+
+msgid "early_intervention_desc_text_4_4"
+msgstr "<b>延伸遊戲</b>：根據孩子的興趣，加入有目的的動作、物件及語言。"
+
+msgid "early_intervention_desc_text_4_5"
+msgstr "<b>有意識地停頓</b>：給孩子機會主動溝通。"
+
+msgid "early_intervention_desc_text_4_6"
+msgstr "<b>有意識地提供語言輸入(language input)</b>：根據孩子當下注意的事物提供合適的語言。"
+
+msgid "early_intervention_desc_text_4_7"
+msgstr "<b>回應孩子的溝通</b>：留意並回應孩子的聲音、手勢、表情及動作。"
+
+msgid "early_intervention_desc_text_4_8"
+msgstr "<b>延伸溝通</b>：在孩子的聲音、詞語、手勢及動作上加入更多語言或溝通內容。"
+
+msgid "early_intervention_desc_text_4_9"
+msgstr "<b>日常練習</b>：在遊戲及日常生活中創造自然的溝通機會。"
+
+msgid "early_intervention_desc_text_4_10"
+msgstr "<b>早期介入並不只是「陪孩子玩」，而是改變家長與孩子溝通和互動的方式</b>，讓家長能夠在日常生活中更有信心地支援孩子的溝通發展。"
+
 # blog.html --------
 msgid "blog_header"
 msgstr "文章"

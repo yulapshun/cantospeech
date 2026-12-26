@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="{{ gettext("lang_code") }}">
+  <head>
+    <title>{{ gettext("title") }}</title>
+    {% include 'head_common.html' %}
+  </head>
+  <body class="service-page stuttering-fluency-page">
+    {% with current_page="/early_intervention.html" %}
+      {% include 'header.html' %}
+    {% endwith %}
+    <main>
+      <h1>{{ _("early_intervention_header") }}</h1>
+      <h4>{{ _("early_intervention_subheader") }}</h4>
+      <section>
+        <h5>{{ _("early_intervention_desc_header_1") }}</h5>
+        <div><u>{{ _("early_intervention_desc_text_1_1") }}</u></div>
+        <div>{{ _("early_intervention_desc_text_1_2") }}</div>
+        <br />
+        <div>{{ _("early_intervention_desc_text_1_3") }}</div>
+        <ul>
+          <li>{{ _("early_intervention_desc_text_1_4") }}</li>
+          <li>{{ _("early_intervention_desc_text_1_5") }}</li>
+          <li>{{ _("early_intervention_desc_text_1_6") }}</li>
+          <li>{{ _("early_intervention_desc_text_1_7") }}</li>
+          <li>{{ _("early_intervention_desc_text_1_8") }}</li>
+        </ul>
+        <br />
+        <div>{{ _("early_intervention_desc_text_1_9") }}</div>
+        <br />
+        <div><u>{{ _("early_intervention_desc_text_1_10") }}</u></div>
+        <div>{{ _("early_intervention_desc_text_1_11") }}</div>
+        <br />
+        <div>{{ _("early_intervention_desc_text_1_12") }}</div>
+        <ul>
+          <li>{{ _("early_intervention_desc_text_1_13") }}</li>
+          <li>{{ _("early_intervention_desc_text_1_14") }}</li>
+          <li>{{ _("early_intervention_desc_text_1_15") }}</li>
+          <li>{{ _("early_intervention_desc_text_1_16") }}</li>
+          <li>{{ _("early_intervention_desc_text_1_17") }}</li>
+          <li>{{ _("early_intervention_desc_text_1_18") }}</li>
+        </ul>
+        <br />
+        <div>{{ _("early_intervention_desc_text_1_19") }}</div>
+      </section>
+      <section>
+        <h5>{{ _("early_intervention_desc_header_2") }}</h5>
+        <div>{{ _("early_intervention_desc_text_2_1") }}</div>
+        <ul>
+          <li>{{ _("early_intervention_desc_text_2_2")|safe }}</li>
+          <li>{{ _("early_intervention_desc_text_2_3")|safe }}</li>
+          <li>{{ _("early_intervention_desc_text_2_4")|safe }}</li>
+          <li>{{ _("early_intervention_desc_text_2_5")|safe }}</li>
+          <li>{{ _("early_intervention_desc_text_2_6")|safe }}</li>
+          <li>{{ _("early_intervention_desc_text_2_7")|safe }}</li>
+        </ul>
+      </section>
+      <section>
+        <h5>{{ _("early_intervention_desc_header_3") }}</h5>
+        <div>{{ _("early_intervention_desc_text_3_1")|safe }}</div>
+        <ul>
+          <li>{{ _("early_intervention_desc_text_3_2") }}</li>
+          <li>{{ _("early_intervention_desc_text_3_3") }}</li>
+          <li>{{ _("early_intervention_desc_text_3_4") }}</li>
+        </ul>
+      </section>
+      <section>
+        <h5>{{ _("early_intervention_desc_header_4") }}</h5>
+        <div>{{ _("early_intervention_desc_text_4_1") }}</div>
+        <div>{{ _("early_intervention_desc_text_4_2")|safe }}</div>
+        <ul>
+          <li>{{ _("early_intervention_desc_text_4_3")|safe }}</li>
+          <li>{{ _("early_intervention_desc_text_4_4")|safe }}</li>
+          <li>{{ _("early_intervention_desc_text_4_5")|safe }}</li>
+          <li>{{ _("early_intervention_desc_text_4_6")|safe }}</li>
+          <li>{{ _("early_intervention_desc_text_4_7")|safe }}</li>
+          <li>{{ _("early_intervention_desc_text_4_8")|safe }}</li>
+          <li>{{ _("early_intervention_desc_text_4_9")|safe }}</li>
+        </ul>
+        <div>{{ _("early_intervention_desc_text_4_10")|safe }}</div>
+        <div class="button-container">
+          <div></div>
+          <a class="button-link light appointment-btn" href="{{ gettext("contact_link") }}">{{ gettext("book_an_appointment") }}</a>
+        </div>
+      </section>
+    </main>
+    {% include 'footer.html' %}
+  </body>
+</html>
