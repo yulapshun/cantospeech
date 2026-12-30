@@ -494,11 +494,11 @@ footer {
   color: #609165;
 }
 
-.stuttering-fluency-page section .two-columns, .articulation-speech-sound-disorders-page section .two-columns{
+.stuttering-fluency-page section .two-columns, .articulation-speech-sound-disorders-page section .two-columns, .social-communication-page section .two-columns {
   margin-block: calc(4 * var(--default-margin));
 }
 
-.stuttering-fluency-page .button-container, .articulation-speech-sound-disorders-page .button-container {
+.stuttering-fluency-page .button-container, .articulation-speech-sound-disorders-page .button-container, .social-communication-page .button-container {
   align-items: center;
   justify-content: space-between;
 }

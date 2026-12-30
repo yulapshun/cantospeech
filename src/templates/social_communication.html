@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="{{ _("lang_code") }}">
+  <head>
+    <title>{{ _("title") }}</title>
+    {% include 'head_common.html' %}
+  </head>
+  <body class="service-page social-communication-page">
+    {% with current_page="/social_communication.html" %}
+      {% include 'header.html' %}
+    {% endwith %}
+    <main>
+      <h1>{{ _("social_communication_header") }}</h1>
+      <h4>{{ _("social_communication_subheader") }}</h4>
+      <section>
+        <h5>{{ _("social_communication_desc_header_1") }}</h5>
+        <img src="{{ _("social_communication_image_1") }}" alt="{{ _("social_communication_image_1_alt_text") }}" loading="lazy" />
+      </section>
+      <section>
+        <h5>{{ _("social_communication_desc_header_2") }}</h5>
+        <img src="{{ _("social_communication_image_2") }}" alt="{{ _("social_communication_image_2_alt_text") }}" loading="lazy" />
+        <p>{{ _("social_communication_desc_text_2_1")|safe }}</p>
+        <ul>
+          <li>{{ _("social_communication_desc_text_2_2") }}</li>
+          <li>{{ _("social_communication_desc_text_2_3") }}</li>
+          <li>{{ _("social_communication_desc_text_2_4") }}</li>
+          <li>{{ _("social_communication_desc_text_2_5") }}</li>
+          <li>{{ _("social_communication_desc_text_2_6") }}</li>
+        </ul>
+      </section>
+      <section>
+        <h5>{{ _("social_communication_desc_header_3") }}</h5>
+        <p>{{ _("social_communication_desc_text_3_1") }}</p>
+        <p>{{ _("social_communication_desc_text_3_2") }}</p>
+      </section>
+      <section>
+        <h5>{{ _("social_communication_desc_header_4") }}</h5>
+        <p>{{ _("social_communication_desc_text_4_1") }}</p>
+      </section>
+      <section>
+        <div class="button-container">
+          <div> </div>
+          <a class="button-link light appointment-btn" href="{{ _("contact_link") }}">{{ _("book_an_appointment") }}</a>
+        </div>
+      </section>
+    </main>
+    {% include 'footer.html' %}
+  </body>
+</html>

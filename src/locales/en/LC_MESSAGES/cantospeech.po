@@ -807,6 +807,65 @@ msgstr "Gradually reduces support as the child gains accuracy"
 msgid "articulation_speech_sound_disorders_text_1"
 msgstr "Other evidence-based approaches may be used depending on your child’s speech profile and goals."
 
+# social_communication.html --------
+
+msgid "social_communication_header"
+msgstr "Social Communication"
+
+msgid "social_communication_subheader"
+msgstr "Social Communication Therapy in Toronto & North York"
+
+msgid "social_communication_desc_header_1"
+msgstr "1. What Is the Difference Between Social Thinking and Social Skills?"
+
+msgid "social_communication_image_1"
+msgstr "/images/social_communication_1_en.png"
+
+msgid "social_communication_image_1_alt_text"
+msgstr "Social Thinking vs Social Skills"
+
+msgid "social_communication_desc_header_2"
+msgstr "2.Why Is It Important to Understand Thoughts, Feelings, and Actions?"
+
+msgid "social_communication_image_2"
+msgstr "/images/social_communication_2_en.png"
+
+msgid "social_communication_image_2_alt_text"
+msgstr "thoughts - feelings - actionl"
+
+msgid "social_communication_desc_text_2_1"
+msgstr "<b>Our thoughts, feelings, and actions are connected.</b> What we think can affect how we feel and what we do, while our actions can affect how others think and feel. Understanding this helps children:"
+
+msgid "social_communication_desc_text_2_2"
+msgstr "Understand why people behave differently"
+
+msgid "social_communication_desc_text_2_3"
+msgstr "Consider others’ perspectives"
+
+msgid "social_communication_desc_text_2_4"
+msgstr "Predict what may happen next"
+
+msgid "social_communication_desc_text_2_5"
+msgstr "Adjust their responses in different situations"
+
+msgid "social_communication_desc_text_2_6"
+msgstr "Handle unexpected or changing situations"
+
+msgid "social_communication_desc_header_3"
+msgstr "3. Why Does My Child Misunderstand Social Situations?"
+
+msgid "social_communication_desc_text_3_1"
+msgstr "Social situations involve many clues, including facial expressions, body language, tone of voice, words, context, other people’s perspectives, and hidden social rules."
+
+msgid "social_communication_desc_text_3_2"
+msgstr "Children and teens with Autism Spectrum Disorder (ASD) may have difficulty noticing, interpreting, or putting together social cues, such as facial expressions, body language, tone of voice, context, other people’s perspectives, and hidden social rules. This can make it harder to understand what is happening, what others may be thinking or feeling, and what to do next."
+
+msgid "social_communication_desc_header_4"
+msgstr "4. What Does Social Communication Therapy Involve?"
+
+msgid "social_communication_desc_text_4_1"
+msgstr "Social communication therapy may incorporate Social Thinking® frameworks to help children understand social situations, consider different perspectives, and connect thoughts, feelings, and actions. Therapy may also target conversation skills, flexible thinking, problem-solving, perspective-taking, and understanding hidden social rules, depending on the child’s needs."
+
 # blog.html --------
 msgid "blog_header"
 msgstr "Blog"
