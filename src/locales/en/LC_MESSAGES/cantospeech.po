@@ -701,6 +701,112 @@ msgstr "Everyday practice — use play and daily routines to support communicati
 msgid "early_intervention_desc_text_4_10"
 msgstr "Early intervention is not simply “playing with your child.” It is about changing how we communicate and interact with the child throughout the day. The goal is to help parents confidently support their child’s communication throughout the day."
 
+# articulation_speech_sound_disorders.html --------
+msgid "articulation_speech_sound_disorders_header"
+msgstr "Articulation and speech sound disorders"
+
+msgid "articulation_speech_sound_disorders_subheader"
+msgstr "Articulation Therapy in Toronto & North York"
+
+msgid "articulation_speech_sound_disorders_desc_header_1"
+msgstr "1. Why Is My Child Having Trouble With Certain Sounds?"
+
+msgid "articulation_speech_sound_disorders_desc_text_1_1"
+msgstr "Children may have difficulty with speech sounds for different reasons, including speech development, motor planning, hearing or other factors."
+
+msgid "articulation_speech_sound_disorders_desc_header_2"
+msgstr "2. Can a Tongue-Tie Affect My Child’s Speech?"
+
+msgid "articulation_speech_sound_disorders_desc_text_2_1"
+msgstr "A tongue-tie (ankyloglossia) can restrict tongue movement and may affect certain speech sounds that require precise tongue-tip movement, such as /t, d, n, l, s, z, r/ and /th/. However, tongue-tie does not necessarily cause speech difficulties. Speech difficulties may instead be related to speech sound development, motor planning, or other factors."
+
+msgid "articulation_speech_sound_disorders_desc_header_3"
+msgstr "3. My Child Can Say the Sound Sometimes—Why Is It Still Difficult?"
+
+msgid "articulation_speech_sound_disorders_desc_text_3_1"
+msgstr "Producing a sound correctly sometimes does not mean a child can use it consistently in everyday speech. Speech sound therapy typically follows a hierarchy, gradually moving from easier to more challenging levels:"
+
+msgid "articulation_speech_sound_disorders_desc_text_3_2"
+msgstr "Sound → Syllables → Words → Phrases → Sentences → Conversation"
+
+msgid "articulation_speech_sound_disorders_desc_text_3_3"
+msgstr "As your child becomes more accurate, practice progresses to more natural speaking situations. The goal is consistent, automatic sound production in everyday conversation."
+
+msgid "articulation_speech_sound_disorders_desc_header_4"
+msgstr "4.What’s the Difference Between Articulation Disorder, Phonological Disorders & Childhood Apraxia of Speech (CAS)?"
+
+msgid "articulation_speech_sound_disorders_image_4_1"
+msgstr "/images/speech_sound_disorders_1_en.png"
+
+msgid "articulation_speech_sound_disorders_image_4_1_alt_text"
+msgstr "Understanding speech sound disorders"
+
+msgid "articulation_speech_sound_disorders_desc_header_5"
+msgstr "5. What Does Speech Sound Therapy Involve?"
+
+msgid "articulation_speech_sound_disorders_desc_text_5_1"
+msgstr "Speech sound therapy is individualized to your child’s needs and may include:"
+
+msgid "articulation_speech_sound_disorders_desc_text_5_2"
+msgstr "Listening & sound awareness"
+
+msgid "articulation_speech_sound_disorders_desc_text_5_3"
+msgstr "Learning how to produce and coordinate sounds"
+
+msgid "articulation_speech_sound_disorders_desc_text_5_4"
+msgstr "Practicing sounds from words to sentences and conversation"
+
+msgid "prompt_poster_link"
+msgstr "/images/prompt_poster_en.png"
+
+msgid "articulation_speech_sound_disorders_prompt_header"
+msgstr "PROMPT<br />(Prompts for Restructuring Oral Muscular Phonetic Targets)"
+
+msgid "articulation_speech_sound_disorders_prompt_text_1"
+msgstr "A hands‑on speech therapy approach that helps with speech sound production using guided tactile cues that support jaw, lips, tongue and movement for clearer speech."
+
+msgid "articulation_speech_sound_disorders_prompt_text_2"
+msgstr "Research-based"
+
+msgid "articulation_speech_sound_disorders_prompt_text_3"
+msgstr "PROMPT (Prompts for Restructuring Oral Muscular Phonetic Targets) is a trademarked approach developed by the PROMPT Institute in the United States"
+
+msgid "articulation_speech_sound_disorders_prompt_text_4"
+msgstr "Focuses on speech movement patterns"
+
+msgid "articulation_speech_sound_disorders_prompt_text_5"
+msgstr "Builds motor planning and coordination"
+
+msgid "articulation_speech_sound_disorders_prompt_text_6"
+msgstr "Integrated into natural communication"
+
+msgid "dttc_poster_link"
+msgstr "/images/dttc_poster_en.png"
+
+msgid "articulation_speech_sound_disorders_dttc_header"
+msgstr "DTTC<br />(Dynamic Temporal and Tactile Cueing)"
+
+msgid "articulation_speech_sound_disorders_dttc_text_1"
+msgstr "A motor-based speech therapy approach designed to help children with Childhood Apraxia of Speech (CAS) improve the planning and coordination of speech movements."
+
+msgid "articulation_speech_sound_disorders_dttc_text_2"
+msgstr "Evidence-based"
+
+msgid "articulation_speech_sound_disorders_dttc_text_3"
+msgstr "DTTC was developed by Edith Strand and is specifically designed for children with CAS"
+
+msgid "articulation_speech_sound_disorders_dttc_text_4"
+msgstr "Focuses on speech motor planning"
+
+msgid "articulation_speech_sound_disorders_dttc_text_5"
+msgstr "Uses dynamic, multimodal cueing (e.g., visual, auditory, and tactile) with repeated practice"
+
+msgid "articulation_speech_sound_disorders_dttc_text_6"
+msgstr "Gradually reduces support as the child gains accuracy"
+
+msgid "articulation_speech_sound_disorders_text_1"
+msgstr "Other evidence-based approaches may be used depending on your child’s speech profile and goals."
+
 # blog.html --------
 msgid "blog_header"
 msgstr "Blog"

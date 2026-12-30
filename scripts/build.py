@@ -15,7 +15,8 @@ LOCALES_DIR = os.path.join(os.path.dirname(__file__),"../src/locales")
 TEMPLATE_DIRS = [os.path.join(os.path.dirname(__file__), dir)
                  for dir in ("../src/templates", "../src/templates/components", "../src/blog")]
 TEMPLATE_LIST = ["index.html", "about.html", "contact.html", "resources.html", "speech_therapy.html", "cantonese.html",
-                 "stuttering_fluency.html", "early_intervention.html", "blog.html"]
+                 "stuttering_fluency.html", "early_intervention.html", "articulation_speech_sound_disorders.html",
+                 "blog.html"]
 OUTPUT_DIR = os.path.join(os.path.dirname(__file__), "../docs")
 LANGUAGES = ["en", "zh"]
 DEFAULT_LANGUAGE = "en"

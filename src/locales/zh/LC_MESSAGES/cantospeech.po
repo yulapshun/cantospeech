@@ -700,6 +700,112 @@ msgstr "<b>日常練習</b>：在遊戲及日常生活中創造自然的溝通�
 msgid "early_intervention_desc_text_4_10"
 msgstr "<b>早期介入並不只是「陪孩子玩」，而是改變家長與孩子溝通和互動的方式</b>，讓家長能夠在日常生活中更有信心地支援孩子的溝通發展。"
 
+# articulation_speech_sound_disorders.html --------
+msgid "articulation_speech_sound_disorders_header"
+msgstr "咬字發音"
+
+msgid "articulation_speech_sound_disorders_subheader"
+msgstr "發音治療 (北約克及多倫多)"
+
+msgid "articulation_speech_sound_disorders_desc_header_1"
+msgstr "1. 為甚麼孩子不能準確發出某些音？"
+
+msgid "articulation_speech_sound_disorders_desc_text_1_1"
+msgstr "孩子在發音方面出現困難可能有不同原因，例如語音發展、動作計劃、聽力或其他因素。"
+
+msgid "articulation_speech_sound_disorders_desc_header_2"
+msgstr "2. 「痂脷根」/舌繫帶過短會影響孩子的發音嗎？"
+
+msgid "articulation_speech_sound_disorders_desc_text_2_1"
+msgstr "「痂脷根」/舌繫帶過短（tongue-tie/ankyloglossia）可能會限制舌頭活動，並可能影響一些需要精細舌尖動作的語音，例如 /t、d、n、l、s、z、r/ 及 /th/。但舌繫帶過短並不一定會造成發音困難。發音問題也可能與語音發展、動作計劃或其他因素有關"
+
+msgid "articulation_speech_sound_disorders_desc_header_3"
+msgstr "3. 孩子有時能發出這個音，但為甚麼平時聽起上來也是怪怪的？"
+
+msgid "articulation_speech_sound_disorders_desc_text_3_1"
+msgstr "孩子有時能正確發出一個音，並不代表他能在日常說話中穩定地運用這個音。言語治療通常會按照由易到難的階段逐步練習："
+
+msgid "articulation_speech_sound_disorders_desc_text_3_2"
+msgstr "單音 → 音節 → 詞語 → 短語 → 句子 → 對話"
+
+msgid "articulation_speech_sound_disorders_desc_text_3_3"
+msgstr "隨著孩子的發音越來越準確，練習會逐漸提升至對話情境。目標是讓孩子能在日常對話中穩定及自然地使用正確的語音。"
+
+msgid "articulation_speech_sound_disorders_desc_header_4"
+msgstr "4.構音障礙、音韻障礙及兒童言語失用症（CAS）有甚麼分別？"
+
+msgid "articulation_speech_sound_disorders_image_4_1"
+msgstr "/images/speech_sound_disorders_1_zh.png"
+
+msgid "articulation_speech_sound_disorders_image_4_1_alt_text"
+msgstr "Understanding speech sound disorders"
+
+msgid "articulation_speech_sound_disorders_desc_header_5"
+msgstr "5. 發音治療包括甚麼？"
+
+msgid "articulation_speech_sound_disorders_desc_text_5_1"
+msgstr "發音治療是根據孩子的需要而設計，可能包括："
+
+msgid "articulation_speech_sound_disorders_desc_text_5_2"
+msgstr "聆聽及語音意識"
+
+msgid "articulation_speech_sound_disorders_desc_text_5_3"
+msgstr "學習正確發音及協調發音的動作"
+
+msgid "articulation_speech_sound_disorders_desc_text_5_4"
+msgstr "由詞語逐步練習至句子及日常對話"
+
+msgid "prompt_poster_link"
+msgstr "/images/prompt_poster_zh.png"
+
+msgid "articulation_speech_sound_disorders_prompt_header"
+msgstr "PROMPT<br />(Prompts for Restructuring Oral Muscular Phonetic Targets)"
+
+msgid "articulation_speech_sound_disorders_prompt_text_1"
+msgstr "透過觸覺提示協助下顎、嘴唇及舌頭的動作和協調，從而改善發音清晰度。"
+
+msgid "articulation_speech_sound_disorders_prompt_text_2"
+msgstr "以實證為基礎"
+
+msgid "articulation_speech_sound_disorders_prompt_text_3"
+msgstr "本計劃由美國 PROMPT Institute 開發"
+
+msgid "articulation_speech_sound_disorders_prompt_text_4"
+msgstr "著重言語動作計劃"
+
+msgid "articulation_speech_sound_disorders_prompt_text_5"
+msgstr "促進動作計劃及協調"
+
+msgid "articulation_speech_sound_disorders_prompt_text_6"
+msgstr "融入自然溝通"
+
+msgid "dttc_poster_link"
+msgstr "/images/dttc_poster_zh.png"
+
+msgid "articulation_speech_sound_disorders_dttc_header"
+msgstr "DTTC<br />(Dynamic Temporal and Tactile Cueing)"
+
+msgid "articulation_speech_sound_disorders_dttc_text_1"
+msgstr "幫助患有兒童言語失用症（CAS）的兒童改善言語動作的計劃及協調"
+
+msgid "articulation_speech_sound_disorders_dttc_text_2"
+msgstr "以實證為基礎"
+
+msgid "articulation_speech_sound_disorders_dttc_text_3"
+msgstr "本計劃由 Edith Strand 開發，專門用於兒童言語失用症（CAS）。"
+
+msgid "articulation_speech_sound_disorders_dttc_text_4"
+msgstr "著重言語動作計劃"
+
+msgid "articulation_speech_sound_disorders_dttc_text_5"
+msgstr "透過動態及多種提示（例如視覺、聽覺及觸覺提示）配合重複練習"
+
+msgid "articulation_speech_sound_disorders_dttc_text_6"
+msgstr "隨著孩子的準確度提高，逐步減少提示及支援"
+
+msgid "articulation_speech_sound_disorders_text_1"
+msgstr "言語治療師亦會因應孩子的發音表現及治療目標，選擇其他合適的治療方法。"
+
 # blog.html --------
 msgid "blog_header"
 msgstr "文章"

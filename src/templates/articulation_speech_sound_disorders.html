@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="{{ _("lang_code") }}">
+  <head>
+    <title>{{ _("title") }}</title>
+    {% include 'head_common.html' %}
+  </head>
+  <body class="service-page articulation-speech-sound-disorders-page">
+    {% with current_page="/articulation_speech_sound_disorders.html" %}
+      {% include 'header.html' %}
+    {% endwith %}
+    <main>
+      <h1>{{ _("articulation_speech_sound_disorders_header") }}</h1>
+      <h4>{{ _("articulation_speech_sound_disorders_subheader") }}</h4>
+      <section>
+        <h5>{{ _("articulation_speech_sound_disorders_desc_header_1") }}</h5>
+        <p>{{ _("articulation_speech_sound_disorders_desc_text_1_1") }}</p>
+      </section>
+      <section>
+        <h5>{{ _("articulation_speech_sound_disorders_desc_header_2") }}</h5>
+        <p>{{ _("articulation_speech_sound_disorders_desc_text_2_1") }}</p>
+      </section>
+      <section>
+        <h5>{{ _("articulation_speech_sound_disorders_desc_header_3") }}</h5>
+        <p>{{ _("articulation_speech_sound_disorders_desc_text_3_1") }}</p>
+        <p><b>{{ _("articulation_speech_sound_disorders_desc_text_3_2") }}</b></p>
+        <p>{{ _("articulation_speech_sound_disorders_desc_text_3_3") }}</p>
+      </section>
+      <section>
+        <h5>{{ _("articulation_speech_sound_disorders_desc_header_4") }}</h5>
+        <div style="text-align: center">
+          <img class="poster" src="{{ _("articulation_speech_sound_disorders_image_4_1") }}" alt="{{ _("articulation_speech_sound_disorders_image_4_1_alt_text") }}" loading="lazy" />
+        </div>
+      </section>
+      <section>
+        <h5>{{ _("articulation_speech_sound_disorders_desc_header_5") }}</h5>
+        <div>{{ _("articulation_speech_sound_disorders_desc_text_5_1") }}</div>
+        <ul>
+          <li>{{ _("articulation_speech_sound_disorders_desc_text_5_2") }}</li>
+          <li>{{ _("articulation_speech_sound_disorders_desc_text_5_3") }}</li>
+          <li>{{ _("articulation_speech_sound_disorders_desc_text_5_4") }}</li>
+        </ul>
+      </section>
+      <section>
+        <div class="two-columns prompt">
+          <div class="left">
+            <section>
+              <img class="poster" src="{{ gettext("prompt_poster_link") }}" alt="{{ gettext("prompt_poster_alt_text") }}"
+                loading="lazy" />
+            </section>
+          </div>
+          <div class="right">
+            <section>
+              <h2>{{ gettext("articulation_speech_sound_disorders_prompt_header")|safe }}</h2>
+              {{ gettext("articulation_speech_sound_disorders_prompt_text_1") }}
+              <ul>
+                <li>{{ gettext("articulation_speech_sound_disorders_prompt_text_2") }}<br />{{ gettext("articulation_speech_sound_disorders_prompt_text_3") }}</li>
+                <li>{{ gettext("articulation_speech_sound_disorders_prompt_text_4") }}</li>
+                <li>{{ gettext("articulation_speech_sound_disorders_prompt_text_5") }}</li>
+                <li>{{ gettext("articulation_speech_sound_disorders_prompt_text_6") }}</li>
+              </ul>
+            </section>
+          </div>
+        </div>
+        <div class="two-columns dttc">
+          <div class="left">
+            <section>
+              <img class="poster" src="{{ gettext("dttc_poster_link") }}" alt="{{ gettext("dttc_poster_alt_text") }}"
+                loading="lazy" />
+            </section>
+          </div>
+          <div class="right">
+            <section>
+              <h2>{{ gettext("articulation_speech_sound_disorders_dttc_header")|safe }}</h2>
+              {{ gettext("articulation_speech_sound_disorders_dttc_text_1") }}
+              <ul>
+                <li>{{ gettext("articulation_speech_sound_disorders_dttc_text_2") }}<br />{{ gettext("articulation_speech_sound_disorders_dttc_text_3") }}</li>
+                <li>{{ gettext("articulation_speech_sound_disorders_dttc_text_4") }}</li>
+                <li>{{ gettext("articulation_speech_sound_disorders_dttc_text_5") }}</li>
+                <li>{{ gettext("articulation_speech_sound_disorders_dttc_text_6") }}</li>
+              </ul>
+            </section>
+          </div>
+        </div>
+        <div class="button-container">
+          <ul>
+            <li>{{ gettext("articulation_speech_sound_disorders_text_1") }}
+          </ul>
+          <a class="button-link light appointment-btn" href="{{ gettext("contact_link") }}">{{ gettext("book_an_appointment") }}</a>
+        </div>
+      </section>
+    </main>
+    {% include 'footer.html' %}
+  </body>
+</html>
