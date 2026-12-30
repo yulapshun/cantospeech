@@ -193,11 +193,20 @@ msgstr "Link to Stuttering and Fluency"
 msgid "stuttering_fluency_poster_alt_text"
 msgstr "Stuttering & fluency poster"
 
+msgid "early_intervention_link_aria_label"
+msgstr "Link to Early Intervention"
+
 msgid "early_intervention_poster_alt_text"
 msgstr "Early intervention poster"
 
+msgid "speech_sound_disorders_link_aria_label"
+msgstr "Link to Speech and Sound Disorders"
+
 msgid "speech_sound_disorders_poster_alt_text"
 msgstr "Speech sound disorders poster"
+
+msgid "social_communication_link_aria_label"
+msgstr "Link to Social Communication"
 
 msgid "social_communication_poster_alt_text"
 msgstr "Social communication poster"
