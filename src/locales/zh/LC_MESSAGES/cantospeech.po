@@ -22,6 +22,18 @@ msgstr "/zh/about.html"
 msgid "speech_therapy_link"
 msgstr "/zh/speech_therapy.html"
 
+msgid "stuttering_fluency_link"
+msgstr "/zh/stuttering_fluency.html"
+
+msgid "early_intervention_link"
+msgstr "/zh/early_intervention.html"
+
+msgid "articulation_speech_sound_disorders_link"
+msgstr "/zh/articulation_speech_sound_disorders.html"
+
+msgid "social_communication_link"
+msgstr "/zh/social_communication.html"
+
 msgid "cantonese_link"
 msgstr "/zh/cantonese.html"
 
@@ -30,9 +42,6 @@ msgstr "/zh/lidcombe.html"
 
 msgid "fluency_link"
 msgstr "/zh/fluency.html"
-
-msgid "stuttering_fluency_link"
-msgstr "/zh/stuttering_fluency.html"
 
 msgid "resources_link"
 msgstr "/zh/resources.html"
@@ -95,6 +104,18 @@ msgstr "服務"
 msgid "speech_therapy_text"
 msgstr "言語評估和治療"
 
+msgid "stuttering_fluency_text"
+msgstr "口吃及說話流暢度"
+
+msgid "early_intervention_text"
+msgstr "早期介入"
+
+msgid "articulation_speech_sound_disorders_text"
+msgstr "咬字發音"
+
+msgid "social_communication_text"
+msgstr "社交溝通"
+
 msgid "cantonese_text"
 msgstr "線上廣東話課程"
 
@@ -103,9 +124,6 @@ msgstr "Lidcombe Program"
 
 msgid "fluency_text"
 msgstr "Fluency Plus Program"
-
-msgid "stuttering_fluency_text"
-msgstr "口吃及說話流暢度"
 
 msgid "resources_text"
 msgstr "資源"

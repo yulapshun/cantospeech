@@ -22,6 +22,18 @@ msgstr "/en/about.html"
 msgid "speech_therapy_link"
 msgstr "/en/speech_therapy.html"
 
+msgid "stuttering_fluency_link"
+msgstr "/en/stuttering_fluency.html"
+
+msgid "early_intervention_link"
+msgstr "/en/early_intervention.html"
+
+msgid "articulation_speech_sound_disorders_link"
+msgstr "/en/articulation_speech_sound_disorders.html"
+
+msgid "social_communication_link"
+msgstr "/en/social_communication.html"
+
 msgid "cantonese_link"
 msgstr "/en/cantonese.html"
 
@@ -30,9 +42,6 @@ msgstr "/en/lidcombe.html"
 
 msgid "fluency_link"
 msgstr "/en/fluency.html"
-
-msgid "stuttering_fluency_link"
-msgstr "/en/stuttering_fluency.html"
 
 msgid "resources_link"
 msgstr "/en/resources.html"
@@ -95,6 +104,18 @@ msgstr "Services"
 msgid "speech_therapy_text"
 msgstr "Speech Therapy Services"
 
+msgid "stuttering_fluency_text"
+msgstr "Stuttering & Fluency"
+
+msgid "early_intervention_text"
+msgstr "Early Intervention"
+
+msgid "articulation_speech_sound_disorders_text"
+msgstr "Articulation And Speech Sound Disorders"
+
+msgid "social_communication_text"
+msgstr "Social Communication"
+
 msgid "cantonese_text"
 msgstr "Online Cantonese Class"
 
@@ -103,9 +124,6 @@ msgstr "Lidcombe Program"
 
 msgid "fluency_text"
 msgstr "Fluency Plus Program"
-
-msgid "stuttering_fluency_text"
-msgstr "Stuttering & Fluency"
 
 msgid "resources_text"
 msgstr "Resources"
